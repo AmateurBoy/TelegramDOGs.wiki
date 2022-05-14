@@ -1,3 +1,4 @@
-Welcome to the TelegramDOGs wiki!
-![princip_krm](https://user-images.githubusercontent.com/90874301/168445679-10d07f05-85f0-4deb-af96-ec6c8a0c1a83.png)
+### Welcome to the TelegramDOGs wiki!
+
+![97a0f59a-6367-4c7a-a6b7-5b43f831a16c](https://user-images.githubusercontent.com/90874301/168445695-a889cee2-72d6-487b-b358-015c4a79959e.png)
 
